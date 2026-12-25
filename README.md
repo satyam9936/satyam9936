@@ -86,6 +86,10 @@ I’m Satyam Rastogi, a developer interested in building across the frontend, ba
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Streak%20goal-105%20days-39D353?style=for-the-badge&labelColor=000000" alt="GitHub streak goal: 105 days" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/satyam-rastogi9936/">Connect with me on LinkedIn</a>
 </p>
 
