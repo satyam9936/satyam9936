@@ -10,6 +10,10 @@
   <a href="https://github.com/satyam9936">GitHub</a>
 </p>
 
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1406928662913093653/1458766322258153543/tumblr_6bee3805a22735175a9477c65e250158_366da51d_540.gif?ex=6b2f9401&is=6b2e4281&hm=6e949057fa6138be36ae5882fb68770ffeba37a7eef3c677b23972ed67e3bb0e" alt="Animated profile artwork" width="100%" />
+</p>
+
 ## About me
 
 I’m a full stack developer interested in building practical web and AI applications, deploying reliable software, and exploring blockchain technologies. My recent learning includes Python and data structures, and I enjoy working across the frontend, backend, and deployment process.
@@ -43,12 +47,6 @@ I’m a full stack developer interested in building practical web and AI applica
 
 <p align="center">
   <a href="https://www.linkedin.com/in/satyam-rastogi9936/">Let’s connect on LinkedIn</a>
-</p>
-
-## Viper
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/satyam9936/satyam9936/main/SNAKEBITE_%20A%20VIPER%E2%80%99S%20TALE%20__%20VALORANT%20-%20YouTube%20-%20Google%20Chrome%2012-02-2022%2012_39_29.png" alt="Satyam's Viper image" width="100%" />
 </p>
 
 ## Contribution snake
