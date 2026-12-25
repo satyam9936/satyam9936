@@ -143,3 +143,9 @@ References: [CRAG paper](https://arxiv.org/abs/2401.15884) · [LangGraph memory 
 <p align="center">
   <img src="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,45:0E4429,100:000000&height=120&section=footer" width="100%" alt="Green wave footer" />
+  <p><b>Building useful software with AI, computer vision, and Web3.</b><br />
+  <a href="mailto:satyamrastogi9936@gmail.com">Let's connect</a></p>
+</div>
