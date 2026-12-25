@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#052e16"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#166534"/><stop offset="1" stop-color="#052e16"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#4ade80"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="500" rx="24" fill="#000"/>
+  <text x="600" y="48" text-anchor="middle" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="27" font-weight="700">3D CNN · learning space and time together</text>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#bbf7d0" text-anchor="middle">
+    <text x="125" y="112">Video / image stack</text>
+    <text x="340" y="112">Conv3D</text>
+    <text x="548" y="112">Pool3D</text>
+    <text x="758" y="112">Conv3D features</text>
+    <text x="1040" y="112">Class / prediction</text>
+  </g>
+  <g stroke="#4ade80" stroke-width="2">
+    <!-- input frame stack -->
+    <g transform="translate(72 164)">
+      <rect x="0" y="25" width="86" height="112" rx="5" fill="#06160c"/>
+      <rect x="12" y="17" width="86" height="112" rx="5" fill="#0b2112"/>
+      <rect x="24" y="9" width="86" height="112" rx="5" fill="url(#front)"/>
+      <path d="M32 94 L53 66 L70 82 L91 49 L110 74" fill="none" stroke="#86efac" stroke-width="3"/>
+      <circle cx="52" cy="52" r="8" fill="#4ade80" stroke="none"/>
+    </g>
+    <!-- conv volume -->
+    <g transform="translate(278 174)">
+      <path d="M0 24 L25 8 H105 L80 24 Z" fill="url(#top)"/>
+      <path d="M80 24 L105 8 V135 L80 151 Z" fill="url(#side)"/>
+      <rect x="0" y="24" width="80" height="127" fill="url(#front)"/>
+      <path d="M0 66 H80 M0 108 H80 M27 24 V151 M53 24 V151" stroke="#4ade80" stroke-opacity=".55"/>
+    </g>
+    <!-- pool volume -->
+    <g transform="translate(497 194)">
+      <path d="M0 22 L22 8 H91 L69 22 Z" fill="url(#top)"/>
+      <path d="M69 22 L91 8 V115 L69 129 Z" fill="url(#side)"/>
+      <rect x="0" y="22" width="69" height="107" fill="url(#front)"/>
+      <path d="M0 58 H69 M0 94 H69 M35 22 V129" stroke="#4ade80" stroke-opacity=".55"/>
+    </g>
+    <!-- deeper feature volumes -->
+    <g transform="translate(705 174)">
+      <path d="M0 24 L25 8 H105 L80 24 Z" fill="url(#top)"/>
+      <path d="M80 24 L105 8 V135 L80 151 Z" fill="url(#side)"/>
+      <rect x="0" y="24" width="80" height="127" fill="url(#front)"/>
+      <path d="M0 45 H80 M0 66 H80 M0 87 H80 M0 108 H80 M0 129 H80 M27 24 V151 M53 24 V151" stroke="#4ade80" stroke-opacity=".55"/>
+    </g>
+    <g transform="translate(739 190)" opacity=".55">
+      <path d="M0 24 L25 8 H105 L80 24 Z" fill="url(#top)"/>
+      <path d="M80 24 L105 8 V135 L80 151 Z" fill="url(#side)"/>
+      <rect x="0" y="24" width="80" height="127" fill="url(#front)"/>
+    </g>
+    <!-- head -->
+    <g transform="translate(969 207)">
+      <rect x="0" y="0" width="120" height="70" rx="12" fill="#0b2112"/>
+      <circle cx="31" cy="35" r="9" fill="#4ade80" stroke="none"/>
+      <circle cx="61" cy="35" r="9" fill="#4ade80" stroke="none"/>
+      <circle cx="91" cy="35" r="9" fill="#4ade80" stroke="none"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#4ade80" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M190 232 H253"/><path d="M397 232 H472"/><path d="M592 232 H675"/><path d="M850 232 H945"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#9ca3af" text-anchor="middle">
+    <text x="121" y="333">depth = frames</text>
+    <text x="337" y="333">spatial + temporal filters</text>
+    <text x="547" y="333">downsample the volume</text>
+    <text x="760" y="333">more channels, richer patterns</text>
+    <text x="1028" y="333">dense / detection head</text>
+  </g>
+  <text x="600" y="420" text-anchor="middle" fill="#86efac" font-family="Arial,sans-serif" font-size="17">Video tensor → Conv3D → Pool3D → Conv3D → Global pooling → task head</text>
+  <text x="600" y="454" text-anchor="middle" fill="#6b7280" font-family="Arial,sans-serif" font-size="14">Concept diagram · feature volumes are drawn in perspective</text>
+</svg>
