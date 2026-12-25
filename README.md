@@ -1,7 +1,11 @@
 <!-- Profile README for @satyam9936 -->
 
 <p align="center">
-  <img src="./assets/satyam-profile-banner.svg" alt="Satyam Rastogi — Full Stack, Blockchain, DevOps, and AI" width="100%" />
+  <img src="./assets/satyam-profile-banner.svg" alt="Animated 3D-style green wireframe orb with Satyam Rastogi profile" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 </p>
 
 <p align="center">
@@ -39,10 +43,6 @@ I’m a full stack developer interested in building practical web and AI applica
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=satyam9936&background=000000&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=7A8F80&currStreakNum=F0FDF4&sideNums=F0FDF4&stroke=238636" alt="GitHub streak in green and black" />
-</p>
-
-<p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1406928662913093653/1458766322258153543/tumblr_6bee3805a22735175a9477c65e250158_366da51d_540.gif?ex=6b2f9401&is=6b2e4281&hm=6e949057fa6138be36ae5882fb68770ffeba37a7eef3c677b23972ed67e3bb0e" alt="Animated profile art" width="420" />
 </p>
 
 <p align="center">
