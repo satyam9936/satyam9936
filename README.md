@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/satyam-rastogi9936/">LinkedIn</a> ·
   <a href="mailto:satyamrastogi9936@gmail.com">Email</a> ·
   <a href="https://github.com/satyam9936">GitHub</a>
@@ -47,4 +43,16 @@ I’m a full stack developer interested in building practical web and AI applica
 
 <p align="center">
   <a href="https://www.linkedin.com/in/satyam-rastogi9936/">Let’s connect on LinkedIn</a>
+</p>
+
+## Viper
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satyam9936/satyam9936/main/SNAKEBITE_%20A%20VIPER%E2%80%99S%20TALE%20__%20VALORANT%20-%20YouTube%20-%20Google%20Chrome%2012-02-2022%2012_39_29.png" alt="Satyam's Viper image" width="100%" />
+</p>
+
+## Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 </p>
