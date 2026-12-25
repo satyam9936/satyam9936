@@ -1,10 +1,7 @@
 <!-- Profile README for @satyam9936 -->
 
-<h1 align="center">Hi 👋, I'm Satyam Rastogi</h1>
-<h3 align="center">Full Stack Developer · Blockchain · DevOps</h3>
-
 <p align="center">
-  Building web experiences and exploring decentralized applications.
+  <img src="./assets/satyam-profile-banner.svg" alt="Satyam Rastogi — Full Stack, Blockchain, DevOps, and AI" width="100%" />
 </p>
 
 <p align="center">
@@ -13,45 +10,41 @@
   <a href="https://github.com/satyam9936">GitHub</a>
 </p>
 
-<p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1406928662913093653/1458766322258153543/tumblr_6bee3805a22735175a9477c65e250158_366da51d_540.gif?ex=6b2f9401&is=6b2e4281&hm=6e949057fa6138be36ae5882fb68770ffeba37a7eef3c677b23972ed67e3bb0e" alt="Animated profile art" width="480" />
-</p>
-
----
-
 ## About me
 
-- 🔭 Currently focused on **blockchain development and DevOps**
-- 🌱 Learning **React, Next.js, Node.js, Alchemy, Solana, Ethereum, and Solidity**
-- 🤝 Interested in collaborating on **Solana wallet integrations and blockchain apps**
-- 💬 Ask me about **React, JavaScript, blockchain, wallets, and tokens**
-- 📫 Reach me at **[satyamrastogi9936@gmail.com](mailto:satyamrastogi9936@gmail.com)**
+I’m a full stack developer interested in building practical web and AI applications, deploying reliable software, and exploring blockchain technologies. My recent learning includes Python and data structures, and I enjoy working across the frontend, backend, and deployment process.
+
+- 🧩 **Focus:** full stack development, DevOps and system deployment, blockchain
+- 🤖 **Exploring:** AI applications, AI agents, and computer vision
+- 🌱 **Learning:** Python, data structures and algorithms, Solana, Ethereum, and Solidity
+- 🤝 **Open to:** collaborating on web apps, blockchain projects, and AI projects
+- 📫 **Contact:** [satyamrastogi9936@gmail.com](mailto:satyamrastogi9936@gmail.com)
 
 ## Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,redux,nextjs,nodejs,express,mongodb,html,css,cpp,java" alt="JavaScript, React, Redux, Next.js, Node.js, Express, MongoDB, HTML, CSS, C++, and Java" />
+  <img src="https://skillicons.dev/icons?i=js,react,redux,nextjs,nodejs,express,mongodb,html,css,python,cpp,java,solidity,postgres,prisma,docker,aws,azure,opencv,pytorch&theme=dark" alt="JavaScript, React, Redux, Next.js, Node.js, Express, MongoDB, HTML, CSS, Python, C++, Java, Solidity, PostgreSQL, Prisma, Docker, AWS, Azure, OpenCV, and PyTorch" />
 </p>
 
-**Web3:** Solana · Ethereum · Solidity · Alchemy
+**Web3:** Solana · Ethereum · Solidity · Alchemy  
+**AI and vision:** AI apps · AI agents · Computer vision · OpenCV · PyTorch  
+**Cloud and deployment:** DevOps · System deployment · Docker · AWS · Azure
 
 ## GitHub activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=satyam9936&show_icons=true&theme=tokyonight&hide_border=true" alt="Satyam's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyam9936&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=satyam9936&show_icons=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=238636&hide_border=false" alt="Satyam's GitHub stats in green and black" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyam9936&layout=compact&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&border_color=238636&hide_border=false" alt="Most used languages in green and black" />
 </p>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=satyam9936&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/satyam9936/satyamReadme/output/github-snake.svg" />
-</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/satyam-rastogi9936/">Connect with me on LinkedIn</a>
+  <img src="https://streak-stats.demolab.com/?user=satyam9936&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=7A8F80&currStreakNum=F0FDF4&sideNums=F0FDF4&stroke=238636" alt="GitHub streak in green and black" />
+</p>
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1406928662913093653/1458766322258153543/tumblr_6bee3805a22735175a9477c65e250158_366da51d_540.gif?ex=6b2f9401&is=6b2e4281&hm=6e949057fa6138be36ae5882fb68770ffeba37a7eef3c677b23972ed67e3bb0e" alt="Animated profile art" width="420" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/satyam-rastogi9936/">Let’s connect on LinkedIn</a>
 </p>
