@@ -82,6 +82,14 @@ flowchart LR
     F --> G[Classification / detection head]
 ```
 
+### How my computer-vision projects work
+
+This diagram summarizes the public workflows in [Football Analysis AI](https://github.com/satyam9936/Football-Analysis-AI-Platform) and [Advanced Lane Finding](https://github.com/satyam9936/AI-Powered-Lane-Detection-System-for-Autonomous-Driving-): detect and track objects in match footage, or calibrate a camera and estimate lane geometry from road images.
+
+<p align="center">
+  <img src="./assets/computer-vision-pipelines.svg" width="100%" alt="Computer vision project architecture for football video analysis and road lane detection" />
+</p>
+
 ## CRAG, short-term memory, and long-term memory
 
 **CRAG** means Corrective Retrieval-Augmented Generation. After retrieval, a lightweight evaluator checks whether the found passages are useful. Strong evidence is refined for the answer; weak or incomplete evidence triggers corrective retrieval, such as rewriting the query or searching another source. The answer is then generated from the improved evidence. CRAG helps recover from poor retrieval; it does not guarantee that a model’s answer is correct.
