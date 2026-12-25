@@ -33,12 +33,12 @@ I’m a full stack developer interested in building practical web and AI applica
 ## GitHub activity
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=satyam9936&show_icons=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=238636&hide_border=false" alt="Satyam's GitHub stats in green and black" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyam9936&layout=compact&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&border_color=238636&hide_border=false" alt="Most used languages in green and black" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=satyam9936&show_icons=true&bg_color=000000&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=238636&hide_border=false" alt="Satyam's GitHub stats in green and black" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyam9936&layout=compact&bg_color=000000&title_color=39D353&text_color=C9D1D9&border_color=238636&hide_border=false" alt="Most used languages in green and black" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=satyam9936&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=7A8F80&currStreakNum=F0FDF4&sideNums=F0FDF4&stroke=238636" alt="GitHub streak in green and black" />
+  <img src="https://streak-stats.demolab.com/?user=satyam9936&background=000000&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=7A8F80&currStreakNum=F0FDF4&sideNums=F0FDF4&stroke=238636" alt="GitHub streak in green and black" />
 </p>
 
 <p align="center">
