@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1406928662913093653/1458766322258153543/tumblr_6bee3805a22735175a9477c65e250158_366da51d_540.gif?ex=6b2f9401&is=6b2e4281&hm=6e949057fa6138be36ae5882fb68770ffeba37a7eef3c677b23972ed67e3bb0e" width="100%" alt="Animated profile artwork" />
+  <img src="./assets/viper.gif" width="100%" alt="Animated Viper artwork from Valorant" />
 </p>
 
 <p align="center">
