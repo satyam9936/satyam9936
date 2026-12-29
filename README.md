@@ -27,10 +27,10 @@ Also in the cupboard: JavaScript, Redux, HTML, CSS, C++, Java, Azure and Alchemy
 
 DeepDraft's code is private for now, but my voice agent can tell you how it works.
 
-<a href="https://github.com/satyam9936/pixivoid"><img src="./art/pixovoid.svg" width="340" alt="Pixovoid turns a prompt into images and videos."></a>
-<a href="https://github.com/satyam9936/veric-review"><img src="./art/vericreview.svg" width="340" alt="VericReview finds bugs and security risks in code changes."></a>
-<a href="https://github.com/satyam9936/Football-Analysis-AI-Platform"><img src="./art/football.svg" width="340" alt="Football Analysis tracks players and the ball, then measures their speed."></a>
-<a href="https://github.com/satyam9936/AI-Powered-Lane-Detection-System-for-Autonomous-Driving-"><img src="./art/lanes.svg" width="340" alt="Lane Finding finds road lanes in video and how sharply they curve."></a>
+<a href="https://github.com/satyam9936/pixivoid"><img src="./art/pixovoid.svg" width="295" alt="Pixovoid turns a prompt into images and videos."></a>
+<a href="https://github.com/satyam9936/veric-review"><img src="./art/vericreview.svg" width="295" alt="VericReview finds bugs and security risks in code changes."></a>
+<a href="https://github.com/satyam9936/Football-Analysis-AI-Platform"><img src="./art/football.svg" width="295" alt="Football Analysis tracks players and the ball, then measures their speed."></a>
+<a href="https://github.com/satyam9936/AI-Powered-Lane-Detection-System-for-Autonomous-Driving-"><img src="./art/lanes.svg" width="295" alt="Lane Finding finds road lanes in video and how sharply they curve."></a>
 
 Also: [VedaAI](https://github.com/satyam9936/VedaAI), an AI assessment project, and my [notes on how AI works](./NOTES.md).
 
