@@ -10,6 +10,10 @@ on:
   push:
     branches:
       - main
+# Only the newest run may draw, so an older one cannot paint over it
+concurrency:
+  group: snake
+  cancel-in-progress: true
 jobs:
   generate:
     runs-on: ubuntu-latest
