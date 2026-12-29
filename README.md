@@ -19,6 +19,12 @@
   <a href="https://github.com/satyam9936"><img src="https://img.shields.io/badge/GitHub-Projects-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"/></a>
 </p>
 
+## Talk to my projects
+
+<p align="center">
+  <a href="https://satyam9936.github.io/satyam9936/talk/"><img src="./assets/talk-button.svg" width="100%" alt="Talk to my projects: open my AI voice agent" /></a>
+</p>
+
 ## What I build
 
 <table width="100%">

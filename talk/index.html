@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talk to Satyam's projects</title>
+<meta name="description" content="A voice agent that answers questions about Satyam Rastogi's projects.">
+<style>
+*{box-sizing:border-box}
+:root{--g:#39d353;--line:#1d5a2b;--ink:#eafbee;--dim:#a3b8a9}
+body{margin:0;min-height:100svh;background:#000 radial-gradient(60rem 34rem at 50% 0,#0b3316,transparent);color:var(--ink);font:1.05rem/1.55 system-ui,"Segoe UI",sans-serif}
+main{max-width:46rem;margin:auto;padding:2rem 1.25rem 3rem;display:grid;gap:1.4rem;justify-items:center}
+h1{margin:0;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1;text-align:center;text-wrap:balance}
+p{margin:0}.dim{color:var(--dim);font-size:.95rem;text-align:center;max-width:36rem}
+a{color:var(--g)}
+#mic{position:relative;width:11rem;height:11rem;border-radius:50%;border:3px solid var(--g);padding:0;overflow:hidden;cursor:pointer;background:#0b2a13;box-shadow:0 0 2.5rem #39d35355}
+#mic img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+#mic:hover{box-shadow:0 0 3.4rem #39d35399}
+body[data-state=listening] #mic{border-color:#fff;animation:beat 1s infinite alternate}
+body[data-state=speaking] #mic{animation:beat .45s infinite alternate}
+@keyframes beat{to{box-shadow:0 0 4.5rem #39d353cc}}
+#state{font-weight:700;color:var(--g);min-height:1.6em;text-align:center}
+#log{width:100%;display:grid;gap:.7rem}
+.say{padding:.75rem 1rem;border-radius:1rem;border:1px solid var(--line);background:#07180c;max-width:88%;overflow-wrap:anywhere}
+.me{justify-self:end;background:#164a24}
+form{display:flex;gap:.6rem;width:100%}
+input{flex:1;min-width:0;font:inherit;color:var(--ink);background:#07180c;border:1px solid var(--g);border-radius:.7rem;padding:.7rem .9rem}
+button{font:inherit;color:var(--ink);background:#0d3a19;border:1px solid var(--g);border-radius:.7rem;padding:.6rem 1rem;cursor:pointer}
+button:hover{background:#165a28}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#ideas{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}#ideas button{font-size:.93rem;padding:.45rem .8rem}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<body data-state="ready">
+<main>
+  <h1>Talk to my projects</h1>
+  <p class="dim">I'm an AI voice agent. Ask me what Satyam Rastogi has built.</p>
+  <button id="mic" aria-label="Ask a question out loud"><img src="../assets/viper.gif" alt=""></button>
+  <p id="state" role="status">Tap the picture and speak</p>
+  <div id="ideas"></div>
+  <div id="log" aria-live="polite"></div>
+  <form id="ask"><input id="q" aria-label="Your question" placeholder="Or type a question" maxlength="300" autocomplete="off"><button>Ask</button></form>
+  <button id="quiet" aria-pressed="false">Mute the voice</button>
+  <p class="dim">Your browser turns speech into text, and may use its maker's online service for that. This page doesn't save what you say. Answers come from notes about the projects.</p>
+  <p class="dim"><a href="https://github.com/satyam9936">GitHub</a> · <a href="https://www.linkedin.com/in/satyam-rastogi9936/">LinkedIn</a></p>
+</main>
+<script type="module">
+// Each note: words that name the subject, questions it answers, and the spoken answer.
+const gh='https://github.com/satyam9936/';
+const NOTES=[
+ {id:'who',names:'satyam|rastogi',ask:['Who is Satyam?','Tell me about yourself','What does he do?','What is his background?'],say:"Satyam Rastogi is a computer science engineering student and developer. He builds full-stack web apps, AI and computer vision projects, and blockchain projects."},
+ {id:'all',ask:['What projects has he built?','Show me the projects','List his work','What have you made?','Which project is best?'],say:"The main ones are DeepDraft, an AI storytelling studio; Pixovoid, for making images and videos; VericReview, which reviews code changes; Football Analysis; Advanced Lane Finding; and VedaAI. Ask me about any of them."},
+ {id:'skills',names:'skills?|tech stack|languages?|rust|python|typescript|solidity|docker|aws',ask:['What are his skills?','Which programming languages does he know?','What technologies does he use?','Does he know Rust or Python?'],say:"He works with TypeScript, JavaScript, Python, React, Next.js, Node and PostgreSQL. For AI he uses OpenCV, PyTorch and LangGraph. He is also learning Rust and Solidity, and works with Docker and cloud services."},
+ {id:'contact',names:'contact|hire|hiring|email|linkedin|internship',ask:['How can I contact him?','Can I hire him?','Is he open to work or collaboration?'],say:"He's interested in collaborating on web apps, AI and blockchain projects. The best way to reach him is LinkedIn. The link is below.",link:'https://www.linkedin.com/in/satyam-rastogi9936/'},
+ {id:'web3',names:'blockchain|web ?3|ethereum|solana|staking|smart contracts?|nft|crypto',ask:['What blockchain projects are there?','Has he written smart contracts?'],say:"His GitHub has several blockchain practice projects: staking contracts, a token bridge, a token launch pad and wallet apps, written with Solidity, TypeScript and JavaScript.",link:'https://github.com/satyam9936?tab=repositories'},
+ {id:'deepdraft',names:'deep ?draft|deep draught|deep drops?|storytelling',ask:['What is DeepDraft?','Tell me about the AI storytelling project','Which app turns memories into films?'],say:"DeepDraft turns a memory into a life story, an animated film, a voice-over, a podcast or a short post. You type it or say it, and you can change each scene by asking. It speaks six languages, including Hindi. Its code is private for now."},
+ {id:'deepdraft-how',of:'deepdraft',ask:['How does DeepDraft work?','What is DeepDraft built with?','What is the architecture and tech stack of DeepDraft?','How does the AI writer work?'],say:"DeepDraft's website uses Next.js. Its AI side is Python and LangGraph, with a team of small steps: a router, research, a planner, up to three writers at once, and a fact check. Gemini does the writing, and PostgreSQL with pgvector searches your notes by meaning."},
+ {id:'pixovoid',names:'pixo ?void|pixi ?void|pixel void|image generat\\w*|video generat\\w*|generative media',ask:['What is Pixovoid?','Which project generates images and videos?'],say:"Pixovoid is a generative media app. You sign in and make videos or images from a prompt, choosing the model, resolution and shape.",link:gh+'pixivoid'},
+ {id:'pixovoid-how',of:'pixovoid',ask:['How does Pixovoid work?','What is Pixovoid built with?','What is the architecture and tech stack of Pixovoid?'],say:"Pixovoid has a React and TypeScript frontend and an Express backend. PostgreSQL with Prisma stores the data, MinIO stores the media, and OpenRouter connects it to the image and video models. It runs in Docker.",link:gh+'pixivoid'},
+ {id:'football',names:'football|soccer|players?|yolo|match',ask:['What is the football analysis project?','Which project tracks players?'],say:"Football Analysis finds and tracks players, referees and the ball in match video. It works out the teams, ball possession, and each player's speed and distance.",link:gh+'Football-Analysis-AI-Platform'},
+ {id:'football-how',of:'football',ask:['How does the football analysis work?','What is football analysis built with?'],say:"Football Analysis uses YOLO to detect people and the ball, and K-means on shirt colours to split the teams. Optical flow measures camera movement, and a perspective transform turns pixels into metres.",link:gh+'Football-Analysis-AI-Platform'},
+ {id:'lane',names:'lanes?|self.?driving|autonomous|road',ask:['What is the lane detection project?','Is there a self-driving car project?'],say:"Advanced Lane Finding detects road lanes in pictures and video. It estimates how much the lane curves and where the car is in it. It's based on Udacity's self-driving car course project.",link:gh+'AI-Powered-Lane-Detection-System-for-Autonomous-Driving-'},
+ {id:'lane-how',of:'lane',ask:['How does lane detection work?','What is lane finding built with?'],say:"First it corrects the camera's distortion, then picks out likely lane pixels using colour and edges. It warps the road to a bird's-eye view, fits curves to the lane lines, and draws them back on the original picture.",link:gh+'AI-Powered-Lane-Detection-System-for-Autonomous-Driving-'},
+ {id:'veric',names:'veric\\w*|very ?creview|pull requests?|code review|security review',ask:['What is VericReview?','Which project reviews code?'],say:"VericReview checks the changes in a pull request. It writes a summary, flags possible bugs and security problems by severity, and suggests improved code.",link:gh+'veric-review'},
+ {id:'veric-how',of:'veric',ask:['How does VericReview work?','What is VericReview built with?'],say:"VericReview is a Python tool with a FastAPI server and a web interface. You give it a diff file, and it can export the review as Markdown for GitHub or as JSON for automated checks.",link:gh+'veric-review'},
+ {id:'veda',names:'veda ?ai|vedas?|weda|assessments?|exams?',ask:['What is VedaAI?','Is there an education project?'],say:"VedaAI is an AI assessment project. It extracts assessment content and maps the answers. You can open it online.",link:'https://veda-ai-seven-dun.vercel.app/'},
+ {id:'agent',names:'this agent|voice agent|are you (an? )?(ai|real|human|robot)',ask:['How do you work?','What are you?','Are you a real person?'],say:"I'm a voice agent, not a person. Your browser listens and speaks. A small AI model in this page matches the meaning of your question to notes about the projects, so I don't make answers up."},
+];
+const $=s=>document.querySelector(s),mic=$('#mic'),state=$('#state'),log=$('#log'),quiet=$('#quiet');
+const IDLE='Tap the picture and speak',Rec=window.SpeechRecognition||window.webkitSpeechRecognition;
+let topic=null,rec=null,muted=false,model=null,vectors=null;
+const set=(s,t)=>{document.body.dataset.state=s;state.textContent=t};
+const ready=()=>set('ready',Rec?IDLE:'Type your question below');
+for(const t of ['What is DeepDraft?','What projects are there?','How does Pixovoid work?','What are his skills?']){const b=document.createElement('button');b.textContent=t;b.onclick=()=>answer(t);$('#ideas').append(b)}
+
+// The meaning model loads quietly. Until then, or if it can't load, matching uses words.
+(async()=>{try{
+ const {pipeline}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.2');
+ const m=await pipeline('feature-extraction','Xenova/all-MiniLM-L6-v2',{dtype:'q8'});
+ const all=NOTES.flatMap(n=>n.ask.map(a=>({n,a})));
+ const out=(await m(all.map(x=>x.a),{pooling:'mean',normalize:true})).tolist();
+ vectors=all.map((x,i)=>({n:x.n,v:out[i]}));model=m;document.body.dataset.model='on';
+}catch(e){document.body.dataset.model='off';console.info('Matching by words only.',e.message)}})();
+
+const HOW=/\b(how (does|do|is|did)|built|build|made (with|of|using)|stack|architecture|technolog\w*|tools?|work(s|ing)?)\b/i;
+const STOP=new Set('what is the a an of does do did how are his he you your me about tell to in with and which has can i it this that'.split(' '));
+const words=t=>t.toLowerCase().match(/[a-z0-9]+/g)?.filter(w=>!STOP.has(w))??[];
+export async function choose(q){
+ const detail=id=>HOW.test(q)&&NOTES.find(n=>n.of===id)||NOTES.find(n=>n.id===id);
+ // A project named out loud always wins over a guess.
+ const named=NOTES.filter(n=>n.names&&new RegExp('\\b('+n.names+')\\b','i').test(q));
+ const project=named.find(n=>NOTES.some(m=>m.of===n.id)||n.id==='veda');
+ if(project)return detail(project.id);
+ if(named.length)return named.find(n=>n.id!=='who')??named[0];
+ if(topic&&/\b(it|its|that|this|more)\b/i.test(q))return detail(topic);
+ if(model){const v=(await model([q],{pooling:'mean',normalize:true})).tolist()[0];
+  let best=null,top=0;for(const x of vectors){const s=x.v.reduce((a,b,i)=>a+b*v[i],0);if(s>top){top=s;best=x.n}}
+  return top>.5?best:null}
+ let best=null,top=0;for(const n of NOTES)for(const a of n.ask){const A=words(a),Q=words(q);const s=Q.filter(w=>A.includes(w)).length/Math.max(1,Math.max(A.length,Q.length));if(s>top){top=s;best=n}}
+ return top>=.5?best:null}
+function bubble(text,mine,link){const d=document.createElement('div');d.className='say'+(mine?' me':'');d.textContent=text;if(link){const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener';a.textContent='Open it';d.append(' ',a)}log.append(d);while(log.children.length>8)log.firstChild.remove();d.scrollIntoView({block:'nearest'})}
+function speak(text){const s=window.speechSynthesis;if(muted||!s)return ready();s.cancel();const u=new SpeechSynthesisUtterance(text);const vs=s.getVoices().filter(v=>v.lang.startsWith('en'));u.voice=vs.find(v=>/natural|google uk english female|samantha|zira/i.test(v.name))??vs[0]??null;u.lang=u.voice?.lang??'en-US';u.onstart=()=>set('speaking','Speaking. Tap to stop');u.onend=u.onerror=ready;s.speak(u)}
+async function answer(q){q=q.trim();if(!q)return;window.speechSynthesis?.cancel();bubble(q,true);set('thinking','Thinking');
+ const n=await choose(q).catch(()=>null);const say=n?.say??"I don't have a note about that. Try asking about DeepDraft, Pixovoid, VericReview, Football Analysis, lane detection or VedaAI.";
+ if(n)topic=n.of??(NOTES.some(m=>m.of===n.id)||n.id==='veda'?n.id:null);
+ bubble(say,false,n?.link);ready();speak(say)}
+mic.onclick=()=>{
+ if(document.body.dataset.state==='speaking'){speechSynthesis.cancel();return ready()}
+ if(rec){rec.stop();return}
+ if(!Rec){$('#q').focus();return}
+ let heard='',why='';rec=new Rec();rec.lang=/^en/.test(navigator.language)?navigator.language:'en-US';rec.interimResults=true;
+ rec.onresult=e=>{heard=[...e.results].map(r=>r[0].transcript).join('');state.textContent=heard};
+ rec.onerror=e=>why=e.error;
+ rec.onend=()=>{rec=null;if(heard)answer(heard);else set('ready',why==='not-allowed'?'The microphone is blocked. Allow it, or type below':why==='network'?'Speech needs the internet. You can type below':"I didn't hear anything. Tap to try again")};
+ set('listening','Listening');try{rec.start()}catch{rec=null;ready()}};
+$('#ask').onsubmit=e=>{e.preventDefault();const i=$('#q');answer(i.value);i.value=''};
+quiet.onclick=()=>{muted=!muted;quiet.setAttribute('aria-pressed',muted);quiet.textContent=muted?'Turn the voice on':'Mute the voice';if(muted){window.speechSynthesis?.cancel();ready()}};
+window.agent={choose,NOTES,reset:()=>topic=null};ready();
+</script>
+</body></html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 150" role="img" aria-label="Talk to my projects">
+<style>.b{fill:#39d353;transform-box:fill-box;transform-origin:center;animation:s 1s ease-in-out infinite alternate}@keyframes s{from{transform:scaleY(.3)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.b{animation:none}}text{font-family:Segoe UI,Arial,sans-serif}</style>
+<rect x="2" y="2" width="816" height="146" rx="24" fill="#04140a" stroke="#39d353" stroke-width="3"/>
+<circle cx="82" cy="75" r="44" fill="#0d3a19" stroke="#39d353" stroke-width="3"/>
+<rect x="72" y="48" width="20" height="34" rx="10" fill="#eafbee"/><path d="M62 70a20 20 0 0 0 40 0M82 90v12M70 102h24" fill="none" stroke="#eafbee" stroke-width="4" stroke-linecap="round"/>
+<text x="150" y="70" font-size="34" font-weight="700" fill="#eafbee">Talk to my projects</text>
+<text x="150" y="104" font-size="20" fill="#a3b8a9">Ask my AI voice agent what I have built</text>
+<rect class="b" x="640" y="45" width="10" height="60" rx="5"/><rect class="b" x="662" y="35" width="10" height="80" rx="5" style="animation-delay:-.3s"/><rect class="b" x="684" y="50" width="10" height="50" rx="5" style="animation-delay:-.7s"/><rect class="b" x="706" y="30" width="10" height="90" rx="5" style="animation-delay:-.5s"/><rect class="b" x="728" y="48" width="10" height="54" rx="5" style="animation-delay:-.15s"/><rect class="b" x="750" y="40" width="10" height="70" rx="5" style="animation-delay:-.85s"/>
+</svg>
