@@ -13,7 +13,7 @@ I'm Satyam Rastogi, a computer science engineering student from Lucknow. I like 
 
 ## What I'm brewing
 
-<picture><source media="(max-width: 600px)" srcset="./art/skills-small.svg"><img src="./art/skills.svg" width="100%" alt="Voice AI listens and speaks in six languages. MCP in Rust gives six tools to Claude and other AI apps. RAG finds the right page by its meaning. AI agents plan, write in parallel and check the facts."></picture>
+<picture><source media="(max-width: 600px)" srcset="./art/skills-small.svg"><img src="./art/skills.svg" width="100%" alt="Voice AI listens and speaks in six languages. MCP in Python gives six tools to Claude and other AI apps. RAG finds the right page by its meaning. AI agents plan, write in parallel and check the facts."></picture>
 
 ## Tech stack
 
