@@ -39,3 +39,9 @@ Also: [VedaAI](https://github.com/satyam9936/VedaAI), an AI assessment project, 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=satyam9936&background=000000&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&dates=7A8F80&currStreakNum=F0FDF4&sideNums=F0FDF4&stroke=238636" alt="GitHub contribution streak" /></p>
 <p align="center"><img src="https://img.shields.io/badge/Streak%20goal-105%20days-39D353?style=for-the-badge&labelColor=000000" alt="GitHub streak goal: 105 days" /></p>
 <img src="https://raw.githubusercontent.com/satyam9936/satyam9936/output/github-snake-dark.svg" width="100%" alt="A snake eating my GitHub contributions">
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,45:0E4429,100:000000&height=120&section=footer" width="100%" alt="Green wave footer" />
+  <p><b>Building useful software with AI, computer vision, and Web3.</b><br />
+  <a href="mailto:satyamrastogi9936@gmail.com">Let's connect</a></p>
+</div>
