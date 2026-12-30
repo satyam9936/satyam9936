@@ -1,6 +1,10 @@
 <picture><source media="(max-width: 600px)" srcset="./art/hero-small.svg"><img src="./art/hero.svg" width="100%" alt="I build AI that listens, remembers and acts. The name Satyam fills with bubbling green liquid."></picture>
 
-I'm Satyam Rastogi, a computer science engineering student from Lucknow. I like turning an idea into something people can use: the AI behind it, the backend that runs it and the screen you touch.
+I build production AI agents, real-time computer vision systems, and full-stack web apps with Python, FastAPI, and React/Next.js.
+
+Over the last couple of years, I’ve shipped low-latency computer vision microservices (<50ms inference at 25–30 FPS) at Clik.ai, scaled full-stack modules for 10,000+ active users at Reliance Jio, and built independent projects like Pixovoid (a multi-tenant GenAI SaaS platform) and real-time YOLOv5 analytics pipelines.
+
+I hold a B.Tech in Computer Science from Sandip University (2026) and am certified in AWS Generative AI, Oracle Agentic AI, and Docker. Lately, I’ve been diving deeper into AI security and Web3. Always happy to connect with fellow builders, founders, and engineering teams.
 
 <a href="https://www.linkedin.com/in/satyam-rastogi9936/"><img src="./art/button-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
 <a href="https://newportfolio-opal-one.vercel.app/"><img src="./art/button-portfolio.svg" height="44" alt="Portfolio"></a>&nbsp;
